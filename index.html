@@ -267,6 +267,7 @@
   <!-- ======================================================
        OPEN SOURCE
   ====================================================== -->
+  <!-- Hidden Open Source section
   <section id="opensource">
     <h2 class="section-title">Open Source</h2>
     <ul class="oss-list">
@@ -295,6 +296,7 @@
       </li>
     </ul>
   </section>
+  -->
 
   <hr class="unseen-section-divider" />
 
@@ -334,6 +336,7 @@
 (function () {
   var countEl = document.getElementById('ccfa-star-count');
   var pillEl = document.getElementById('ccfa-star-pill');
+  if (!countEl || !pillEl) return;
   var apiUrl = 'https://api.github.com/repos/mikubaka88/CCFA-Skills';
   var timer = null;
   function fmt(n) { return Number(n).toLocaleString('en-US'); }
