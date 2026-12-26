@@ -36,12 +36,12 @@ My research operates at the intersection of **Large Language Models (LLMs)** and
 | Venue | Paper | Links |
 |:------|:------|:------|
 | **ACM MM 2026** | CausalSplat: Towards Comprehensive Hierarchical Reasoning in 3D Gaussian Splatting | [arXiv](https://arxiv.org/abs/2608.11150) · [Project](https://jiayuding031020.github.io/CausalSplat/) |
-| **ECCV 2026** | ZeroSplat: Generalized Referring Segmentation in 3D Gaussian Splatting | [arXiv](https://arxiv.org/abs/2607.18801) · [Project](https://inkmind-ai.github.io/ZeroSplat/) |
+| **ECCV 2026** | ZeroSplat: Generalized Referring Segmentation in 3D Gaussian Splatting | [arXiv](https://arxiv.org/abs/2607.18801) · [Project](https://jiayuding031020.github.io/ZeroSplat/) |
 | **CVPR 2026** | ExtrinSplat: Decoupling Geometry and Semantics for Open-Vocabulary Understanding in 3D Gaussian Splatting | — |
 | **ICML 2026** | 3D Scene Assertion Verification | — |
 | **ACM MM 2026** | R4DGS: Referring Segmentation in 4D Gaussian Splatting | [Paper](https://doi.org/10.1145/3767308.3836021) · [Project](https://trump0412.github.io/R4DGS/) · [Code](https://github.com/Trump0412/R4DGS) |
-| **Preprint 2026** | Dyn-3D: Unveiling and Resolving Ego-Motion Ambiguity in Vision-Language Models | [arXiv](https://arxiv.org/abs/2609.01059) · [Project](https://inkmind-ai.github.io/Dyn-3D/) · [Code](https://github.com/InkMind-AI/Dyn-3D) |
-| **Under Review** | 3D Instruction Ambiguity Detection | [arXiv](https://arxiv.org/abs/2601.05991) · [Code](https://github.com/InkMind-AI/Ambiver) · [Project](https://jiayuding031020.github.io/ambi3d/) |
+| **Preprint 2026** | Dyn-3D: Unveiling and Resolving Ego-Motion Ambiguity in Vision-Language Models | [arXiv](https://arxiv.org/abs/2609.01059) · [Project](https://jiayuding031020.github.io/Dyn-3D/) · [Code](https://github.com/JiayuDing031020/Dyn-3D) |
+| **Under Review** | 3D Instruction Ambiguity Detection | [arXiv](https://arxiv.org/abs/2601.05991) · [Code](https://github.com/JiayuDing031020/Ambiver) · [Project](https://jiayuding031020.github.io/ambi3d/) |
 
 ---
 
